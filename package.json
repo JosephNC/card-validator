@@ -11,7 +11,7 @@
   "scripts": {
     "lint": "eslint .",
     "test": "npm run lint && mocha test/**/*.js",
-    "build": "npm run lint && gulp build"
+    "build": "node init && npm run lint && gulp build"
   },
   "author": "",
   "license": "MIT",
